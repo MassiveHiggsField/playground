@@ -20,7 +20,14 @@ All app variants try to implement the same basic todo-app:
 ## Development
 
 This project will use a lot of different docker environments, so there would be a lot of port problems when more than
-one container will be started. So i have tried to give every service their own custom port. The ports start at @todo
+one container will be started. So i have tried to give every service their own custom port. Current port list:
+
+PHP-Symfony-Base / HTTP: 4001
+PHP-Symfony-Base / HTTPS: 4002
+PHP-Symfony-API-Platform: / HTTP: 4011
+PHP-Symfony-API-Platform: / HTTPS: 4012
+
+These are just the default ports, every app variant might have a way to override these (mostly ENV vars)
 
 Everything specific to an app variant will be place in the OVERVIEW.md in the variants root folder.
 

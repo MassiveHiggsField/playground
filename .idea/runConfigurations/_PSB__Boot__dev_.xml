@@ -1,0 +1,15 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="[PSB] Boot (dev)" type="docker-deploy" factoryName="docker-compose.yml" folderName="PHP-Symfony-Base" server-name="Docker">
+    <deployment type="docker-compose.yml">
+      <settings>
+        <option name="secondarySourceFiles">
+          <list>
+            <option value="backend/php/symfony/base/compose.override.yaml" />
+          </list>
+        </option>
+        <option name="sourceFilePath" value="backend/php/symfony/base/compose.yaml" />
+      </settings>
+    </deployment>
+    <method v="2" />
+  </configuration>
+</component>
